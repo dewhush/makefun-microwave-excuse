@@ -1,4 +1,4 @@
-// Carousel Ride, No Heat: writes the entry to /output/entry.txt.
+// Carousel Ride, No Heat — entrypoint that writes the one-liner to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
